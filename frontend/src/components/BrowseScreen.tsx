@@ -419,11 +419,11 @@ export default function BrowseScreen({
                   }}
                   aria-pressed={active}
                   sx={{
-                    height: { xs: isNonAlc ? 40 : 36, sm: 42},
-                    px: {xs: isNonAlc ? 1.5 : 0.5, sm: 0.75},
+                    height: { xs: 36, sm: 42},
+                    px: {xs: 0.75, sm: 1},
                     borderRadius: 999,
-                    fontSize: {xs: isNonAlc ? 15 : 14, sm: 17},
-                    fontWeight: isNonAlc ? 600 : 500,
+                    fontSize: {xs: 14, sm: 17},
+                    fontWeight: 500,
                     bgcolor: '#fff',
                     flexShrink: 0,
                     color: active ? c.gold : c.ink,
