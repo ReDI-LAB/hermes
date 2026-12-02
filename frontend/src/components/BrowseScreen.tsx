@@ -406,7 +406,6 @@ export default function BrowseScreen({
           {!searchMode &&
             chips.map((chip) => {
               const active = attr === chip.id;
-              const isNonAlc = chip.id === "A002";
               return (
                 <Chip
                   key={chip.id || 'all'}
